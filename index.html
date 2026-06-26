@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern App Categories</title>
+    <style>
+        *{ margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        body{ background: linear-gradient(135deg,#16222A,#3A6073); min-height: 100vh; padding: 25px; color: white; }
+        .main-container{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 850px; margin: auto; }
+        .card{ width: 170px; min-height: 240px; margin: auto; padding: 10px; border-radius: 18px; background: rgba(255,255,255,0.12); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); box-shadow: 0 8px 20px rgba(0,0,0,0.3); transition: 0.4s; display: flex; flex-direction: column; align-items: center; }
+        .card:hover{ transform: translateY(-8px) scale(1.03); border: 1px solid #00ffff; }
+        .card img{ width: 100%; height: 100px; object-fit: cover; border-radius: 12px; }
+        .card-title{ font-size: 14px; font-weight: bold; margin: 15px 0; text-align: center; }
+        .scroll-btn{ padding: 8px 16px; border-radius: 20px; font-size: 12px; font-weight: bold; text-decoration: none; color: white; background: linear-gradient(45deg,#ff416c,#ff4b2b); transition: 0.4s; }
+        .scroll-btn:hover{ background: linear-gradient(45deg,#00c6ff,#0072ff); transform: scale(1.05); }
+        .iframe-wrapper{ width: 100%; display: flex; justify-content: center; margin-top: 50px; }
+        iframe{ width: 90%; max-width: 900px; height: 500px; border-radius: 18px; border: 3px solid rgba(255,255,255,0.2); background-color: white; }
+    </style>
+</head>
+<body>
+
+    <main class="main-container">
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4eXFuHUfGH3xKhJeNfaHsQwWfonCtYecssQ&s"><h5 class="card-title">Communication</h5><a href="2.html" target="gif" class="scroll-btn">View All</a></div>
+        <div class="card"><img src="https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2024/08/icons-of-office-excel-and-powerpoint-on-the-left-and-google-docs-sheets-and-slides-on-the-right.jpg?w=1600&h=1200&fit=crop"><h5 class="card-title">Productivity</h5><a href="productivity.html" target="gif" class="scroll-btn">View All</a></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_x1y92f1u_c6999999999999999999999999"><h5 class="card-title">Navigation</h5><a href="9.html" target="gif" class="scroll-btn">View All</a></div>
+        <div class="card"><img src="https://www.motilaloswal.com/media_1031aa5502cb4f6dafccd401fdf9ef64e7d421e7a.jpg"><h5 class="card-title">Food</h5><a href="6.html" target="gif" class="scroll-btn">View All</a></div>
+        <div class="card"><img src="https://thumbs.dreamstime.com/b/amazon-prime-video-icon-ipad-amazon-prime-video-music-netflix-spotify-icon-ipad-screen-next-to-spotify-206796471.jpg"><h5 class="card-title">Entertainment</h5><a href="4.html" target="gif" class="scroll-btn">View All</a></div>
+        <div class="card"><img src="https://www.informalnewz.com/wp-content/webp-express/webp-images/uploads/2025/06/Google-Pay-PhonePe.jpg.webp"><h5 class="card-title">Finance</h5><a href="5.html" target="gif" class="scroll-btn">View All</a></div>
+        <div class="card"><img src="https://cdn-icons-png.flaticon.com/512/3082/3082015.png"><h5 class="card-title">Shopping</h5><a href="shopping.html" target="gif" class="scroll-btn">View All</a></div>
+        <div class="card"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24195347/Health_Connect.jpg?quality=90&strip=all&crop=14.0625,0,71.875,100"><h5 class="card-title">Health</h5><a href="7.html" target="gif" class="scroll-btn">View All</a></div>
+        <div class="card"><img src="https://felloai.com/wp-content/uploads/2025/11/Top-AI-Apps-Chatbots-That-Everybody-Is-Using-in-2025.jpg"><h5 class="card-title">AI Bot</h5><a href="ai.html" target="gif" class="scroll-btn">View All</a></div>
+    </main>
+
+    <section class="iframe-wrapper" id="fram">
+        <iframe src="about:blank" name="gif"></iframe>
+    </section>
+
+    <script>
+        const buttons = document.querySelectorAll(".scroll-btn");
+        buttons.forEach(button => {
+            button.addEventListener("click", function () {
+                document.getElementById("fram").scrollIntoView({ behavior: "smooth" });
+            });
+        });
+    </script>
+</body>
+</html>
